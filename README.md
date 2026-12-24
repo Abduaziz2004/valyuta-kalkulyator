@@ -1,5 +1,7 @@
 # Valyuta kalkulyatori
 
+**[▶ Jonli demo](https://abduaziz2004.github.io/valyuta-kalkulyator/)**
+
 So'm va yana 10 ta valyutani joriy kurs bo'yicha hisoblaydi.
 
 - Kurslar har ochilganda [Exchange Rate API](https://www.exchangerate-api.com)'dan olinadi (kalit kerak emas)
